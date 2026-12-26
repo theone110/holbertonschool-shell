@@ -8,3 +8,4 @@ Shell permissions scripts.
 - 6-multiple_permissions: adds execute to owner and group, and read to others, for the file hello.
 - 7-everybody: adds execute permission to everybody for the file hello.
 - 8-James_Bond: gives all permissions on hello to other users only.
+- 9-John_Doe: sets the mode of the file hello to 753.
