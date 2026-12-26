@@ -8,3 +8,4 @@ Shell basics scripts.
 - 6-firstdirectory: creates the my_first_directory directory in /tmp.
 - 7-movethatfile: moves the file betty from /tmp to /tmp/my_first_directory.
 - 8-firstdelete: deletes the file betty from /tmp/my_first_directory.
+- 9-firstdirdeletion: deletes the my_first_directory directory from /tmp.
