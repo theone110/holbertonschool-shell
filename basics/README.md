@@ -16,3 +16,4 @@ Shell basics scripts.
 - 14-copy_html: copies new or newer HTML files to the parent directory.
 - 15-lets_move: moves all files beginning with an uppercase letter to /tmp/u.
 - 16-clean_emacs: deletes all files ending with ~ in the current directory.
+- 17-tree: creates the directories welcome/to/school in the current directory.
