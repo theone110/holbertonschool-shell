@@ -6,3 +6,4 @@ Shell permissions scripts.
 - 4-empty: creates an empty file called hello.
 - 5-execute: adds execute permission to the owner of the file hello.
 - 6-multiple_permissions: adds execute to owner and group, and read to others, for the file hello.
+- 7-everybody: adds execute permission to everybody for the file hello.
