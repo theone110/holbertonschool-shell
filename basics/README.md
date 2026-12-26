@@ -15,3 +15,4 @@ Shell basics scripts.
 - 13-symbolic_link: creates a symbolic link __ls__ to /bin/ls in the current directory.
 - 14-copy_html: copies new or newer HTML files to the parent directory.
 - 15-lets_move: moves all files beginning with an uppercase letter to /tmp/u.
+- 16-clean_emacs: deletes all files ending with ~ in the current directory.
