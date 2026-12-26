@@ -10,3 +10,4 @@ Shell basics scripts.
 - 8-firstdelete: deletes the file betty from /tmp/my_first_directory.
 - 9-firstdirdeletion: deletes the my_first_directory directory from /tmp.
 - 10-back: changes the working directory to the previous one.
+- 11-lists: lists all files in the current, parent and /boot directories in long format.
