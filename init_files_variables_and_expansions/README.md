@@ -11,3 +11,4 @@
 9-divide_and_rule: prints POWER divided by DIVIDE.
 10-love_exponent_breath: displays BREATH to the power LOVE.
 11-binary_to_decimal: converts BINARY from base 2 to base 10.
+12-combinations: prints all two-letter combinations except oo.
