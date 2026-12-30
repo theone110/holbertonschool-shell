@@ -1,3 +1,4 @@
 # Shell, init files, variables and expansions
 0-alias: creates an alias named ls with the value rm -f *.
 1-hello_you: prints hello followed by the current user.
+2-path: adds /action to the end of the PATH.
