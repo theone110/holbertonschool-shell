@@ -9,3 +9,4 @@
 7-create_global_variable: creates a global variable BEST with the value School.
 8-true_knowledge: prints 128 added to TRUEKNOWLEDGE.
 9-divide_and_rule: prints POWER divided by DIVIDE.
+10-love_exponent_breath: displays BREATH to the power LOVE.
