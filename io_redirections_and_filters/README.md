@@ -15,3 +15,4 @@
 13-unique: prints the words that appear exactly once, sorted.
 14-findthatword: displays lines containing root from /etc/passwd.
 15-countthatword: displays the number of lines containing bin in /etc/passwd.
+16-whatsnext: displays lines containing root and 3 lines after them.
